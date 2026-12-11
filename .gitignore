@@ -1,0 +1,48 @@
+# 本地环境
+.obsidian/
+星河练习/
+.qoder/
+.qoder-cn/
+.workbuddy/
+.history/
+.idea/
+.vscode/
+
+# 内部开发进度与测试证据（不公开）
+PROGRESS.md
+测试/运行结果.txt
+测试/验收运行.txt
+经典算法示例/测试报告.md
+经典算法示例/运行记录.txt
+
+# 依赖、构建与缓存
+node_modules/
+coverage/
+.cache/
+dist/
+build/
+
+# 环境变量与凭据（如将来需要，请提交 .env.example）
+.env
+.env.*
+!.env.example
+.npmrc
+.git-credentials
+.netrc
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+测试/临时/
+tmp/
+temp/
+
+# 操作系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~

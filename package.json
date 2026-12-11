@@ -1,0 +1,17 @@
+{
+  "name": "xinghe-language",
+  "version": "0.1.0",
+  "description": "星河语言：以简体中文为关键字的独立通用脚本语言",
+  "type": "module",
+  "bin": {
+    "xh": "bin/xh.js"
+  },
+  "scripts": {
+    "test": "node 测试/运行全部.js",
+    "xh": "node bin/xh.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
